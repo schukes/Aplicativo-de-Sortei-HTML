@@ -5,6 +5,7 @@ Este documento é o guia da estrutura e das funcionalidades do sistema de sortei
 ## 🚀 Uso Simplificado
 
 Salve o arquivo como `sorteio.html` e abra-o diretamente em qualquer navegador moderno. Todo o código (HTML, CSS e JavaScript) está contido nele.
+Ou abra direto pelo link https://schukes.github.io/Aplicativo-de-Sortei-HTML/
 
 Dois recursos dependem de internet, mas o sorteio funciona sem eles: a fonte Montserrat (Google Fonts) e o confete (CDN `canvas-confetti`). Sem conexão, a página usa a fonte padrão do sistema e o confete simplesmente não aparece.
 
